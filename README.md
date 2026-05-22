@@ -19,4 +19,4 @@ A Smart Student Management System developed using Java, MySQL, and JDBC to pract
 
 ## Author
 
-Rehan Khan
+RehanKhan pathan
